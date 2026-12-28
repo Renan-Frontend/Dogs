@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Dogs - Rede social para cachorros." />
+    <title>Dogs</title>
+    <script>
+      // Restore the original SPA path after the GitHub Pages 404 fallback.
+      (function (locationRef) {
+        if (locationRef.search[1] === "/") {
+          var decoded = locationRef.search
+            .slice(1)
+            .split("&")
+            .map(function (part) {
+              return part.replace(/~and~/g, "&");
+            })
+            .join("?");
+          window.history.replaceState(
+            null,
+            "",
+            locationRef.pathname.slice(0, -1) + decoded + locationRef.hash,
+          );
+        }
+      })(window.location);
+    </script>
+    <script type="module" crossorigin src="/Dogs/assets/index-DqjJdRPb.js"></script>
+    <link rel="stylesheet" crossorigin href="/Dogs/assets/index-zadc2uuK.css">
+  </head>
+
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
